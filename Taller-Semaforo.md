@@ -24,14 +24,15 @@ En este caso vamos a usar un smartphone como **lampara colorada** para reproduci
 ![lampara-col](https://user-images.githubusercontent.com/4281991/202726651-665cec7d-64dd-4ce0-84ec-c9b8f0b20975.png)
 
 Video: https://youtu.be/ia04uMihL54
-[<img src="https://user-images.githubusercontent.com/4281991/202774038-d8ded6d4-186d-4556-b8a5-7741023e5acc.png" width="400"/>](https://youtu.be/ia04uMihL54)
 [![image](https://user-images.githubusercontent.com/4281991/202774038-d8ded6d4-186d-4556-b8a5-7741023e5acc.png)](https://youtu.be/ia04uMihL54)
 
 
 ### Algoritmo
 Un algoritmo es una secuencia de pasos ordenados para lograr un objetivo.
 
-![image](https://user-images.githubusercontent.com/4281991/202769772-45c53678-1523-44aa-8cf2-cdf3d043e1fe.png)
+<img src="https://user-images.githubusercontent.com/4281991/202769772-45c53678-1523-44aa-8cf2-cdf3d043e1fe.png" width="400"/>
+
+
 
 Este algoritmo tiene 3 pasos que se ejecutan en orden, desde arriba hacia abajo. 
 Cuando se completa un paso el programa avanzará al siguiente.
@@ -63,7 +64,7 @@ El bloque **repeat _x_ times** repite las instrucciones dentro de él tantas vec
 
 Creamos un semáforo donde se repite, hasta el infinito, la secuencia: rojo, verde, verde parpadeando 8 veces. Ver video: https://youtu.be/gsCF0cTziXU
 
-![image](https://user-images.githubusercontent.com/4281991/202772028-e92aedc9-d5e7-4f36-840f-22d7901e710d.png)
+<img src="https://user-images.githubusercontent.com/4281991/202772028-e92aedc9-d5e7-4f36-840f-22d7901e710d.png" width="400"/>
 
 El **main loop** repite las instrucciones dentro de él de forma infinita.
 
