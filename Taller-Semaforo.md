@@ -26,9 +26,9 @@ Este algoritmo tiene 3 pasos que se ejecutan en orden, desde arriba hacia abajo.
 Cuando se completa un paso el programa avanzará al siguiente.
 
 Los pasos son:
-1. La lámpara se prende con un color rojo
-2. Espera 3 segundos
-3. La lámpara se prende con un color verde
+1. La lámpara se prende con un color rojo;
+2. Espera 3 segundos;
+3. La lámpara se prende con un color verde;
 
 ¿No hay más instrucciones? El programa **termina**.
 
