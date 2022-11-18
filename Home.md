@@ -31,7 +31,7 @@ Combinando y programando estos dispositivo a través de [Blockly](https://develo
 Los [prototipos](https://github.com/bellinux/protobject-doc/wiki/Prototipos) constituyen la base de partida para desarrollar talleres:
 * Un taller es una **actividad estructurada**, de una duración de ~1.5 horas, que esta diseñada para favorecer el aprendizaje de uno o mas conceptos de programación.
 * Un taller es una actividad donde los estudiantes **crean uno o mas prototipos** a través de un enfoque pedagógico que tiene como objetivo enseñar uno o mas conceptos de programación.
-* Un taller define un escenario claro que soluciona un problema de vida real concreto a través el uso de la programación.
+* Un taller define un **escenario claro** que soluciona un **problema de vida real concreto** a través el uso de la programación.
 
 ![buttontaller](https://user-images.githubusercontent.com/4281991/202736613-e0c4a412-4944-422d-ab6c-39b762d84dbc.png)
 
