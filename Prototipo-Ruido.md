@@ -1,11 +1,14 @@
 ## Descripción
-Faro que parpadea de forma gradual.
+Visualizador de ruido ambiental con histograma historico.
 
 ## Componentes usados
-![lampara-col](https://user-images.githubusercontent.com/4281991/202726651-665cec7d-64dd-4ce0-84ec-c9b8f0b20975.png)
+![noisesensor](https://user-images.githubusercontent.com/4281991/202727664-d6f971ff-0ebb-4741-9f25-5381fc8b023b.png)
+![writedraw](https://user-images.githubusercontent.com/4281991/202727657-41690b82-05c7-4b20-934c-599c7f68871c.png)
 
 ## Bloques
-<img src="https://user-images.githubusercontent.com/4281991/202780192-9d119038-ad9c-4880-8478-1a77c010187d.png"  width="350">
+
+![image](https://user-images.githubusercontent.com/4281991/202787840-717980e4-f332-4ed7-9588-f1442f6b81f6.png)
+
 
 ## Video
-https://youtu.be/aLSMkW1fSws
+https://youtu.be/J-_eHlsvOuU
