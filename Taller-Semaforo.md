@@ -4,7 +4,8 @@ Creamos varios tipos de semáforos.
 ## Materiales necesarios
 1. Calle de papel
 2. Auto
-3. Dos smartphones
+3. Personaje que cruza la calle
+4. Dos smartphones
 
 ## Conceptos ensenados
 * Algoritmo
