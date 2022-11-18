@@ -24,8 +24,8 @@ En este caso vamos a usar un smartphone como **lampara colorada** para reproduci
 ![lampara-col](https://user-images.githubusercontent.com/4281991/202726651-665cec7d-64dd-4ce0-84ec-c9b8f0b20975.png)
 
 Video: https://youtu.be/ia04uMihL54
+[<img src="https://user-images.githubusercontent.com/4281991/202774038-d8ded6d4-186d-4556-b8a5-7741023e5acc.png" width="400"/>](https://youtu.be/ia04uMihL54)
 [![image](https://user-images.githubusercontent.com/4281991/202774038-d8ded6d4-186d-4556-b8a5-7741023e5acc.png)](https://youtu.be/ia04uMihL54)
-
 
 
 ### Algoritmo
@@ -52,7 +52,8 @@ Se crea un semáforo que muestra la secuencia: rojo, verde, verde parpadeando 8 
 
 ### Ciclo simple
 
-![image](https://user-images.githubusercontent.com/4281991/202771420-928d5d46-3d8a-428b-ad17-215836d45f01.png)
+<img src="https://user-images.githubusercontent.com/4281991/202771420-928d5d46-3d8a-428b-ad17-215836d45f01.png" width="400"/>
+
 
 El bloque **repeat _x_ times** repite las instrucciones dentro de él tantas veces como se indique.
 
