@@ -11,5 +11,5 @@ Tienes una idea de prototipo? Agrégala al final de esta tabla.
 | 005| [Faro con interruptor](Prototipo-Faro-Interruptor) | Faro que parpadea con interruptor | [bellinux](https://github.com/bellinux) |
 | 006| [Caja de seguridad](Prototipo-Caja-Seguridad) | Caja de seguridad con alarma se se puede desactivar| [bellinux](https://github.com/bellinux) |
 | 007| [Dispositivo deporte](Prototipo-Deporte) | Dispositivo que indica si el usuario esta haciendo actividad física correctamente| [bellinux](https://github.com/bellinux) |
-| 008| [Visualizador de ruido](Prototipo-Ruido) | Muestra in histórico del ruido ambiental| [bellinux](https://github.com/bellinux) |
+| 008| [Visualizador de ruido](Prototipo-Ruido) | Visualiza histórico del ruido ambiental| [bellinux](https://github.com/bellinux) |
 | 009| [Inclinación botella](Prototipo-Inclinacion-Botella) | Retroalimentación auditiva para ciegos que quieren servirse agua de una botella | [bellinux](https://github.com/bellinux) |
