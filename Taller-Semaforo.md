@@ -76,7 +76,7 @@ Hay una calle por la que pasan muchos autos y poca gente. Así que se decide cre
 
 ### Funcionamiento
 
-Se usan dos smartphone, uno como **semáforo peatonal** con **botón touch** y otro como semáforo para los autos: 
+Se usan dos smartphone, uno como **semáforo peatonal** (lampara coloreada) con **botón touch** y otro como **semáforo para los autos** (otra lampara coloreada): 
 
 ![lampara-col](https://user-images.githubusercontent.com/4281991/202726651-665cec7d-64dd-4ce0-84ec-c9b8f0b20975.png)
 ![touch](https://user-images.githubusercontent.com/4281991/202727655-c025bc86-7378-4fba-abda-b60af06f9407.png)
