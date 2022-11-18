@@ -68,7 +68,8 @@ Creamos un semáforo donde se repite, hasta el infinito, la secuencia: rojo, ver
 
 El **main loop** repite las instrucciones dentro de él de forma infinita.
 
-![image](https://user-images.githubusercontent.com/4281991/202772327-929d79bc-e860-4ebe-aa1d-1a63a4686c05.png)
+<img src="https://user-images.githubusercontent.com/4281991/202772327-929d79bc-e860-4ebe-aa1d-1a63a4686c05.png" width="400"/>
+
 
 ## Semáforo peatonal
 ### Contexto
@@ -89,7 +90,7 @@ Video: https://youtu.be/EYFBdTiFTyM
 
 ### Condicional IF simple
 
-![image](https://user-images.githubusercontent.com/4281991/202773210-8671de31-ed1c-4b61-ae66-c7d937fc2d37.png)
+<img src="https://user-images.githubusercontent.com/4281991/202773210-8671de31-ed1c-4b61-ae66-c7d937fc2d37.png" width="400"/>
 
 El programa **se repite al infinito** poniendo el color del semáforo del auto en verde y el del peatón en rojo.
 
