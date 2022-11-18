@@ -1,5 +1,9 @@
 ## Escenario
 Creamos varios tipos de semáforos.
+Taller basado en los prototipos:
+* [Semáforo simple](https://github.com/bellinux/protobject-doc/wiki/Prototipo-Semaforo-Simple)
+* [Semáforo con parpadeo](https://github.com/bellinux/protobject-doc/wiki/Prototipo-Semaforo-Parpadeo)
+* [Semáforo peatonal](https://github.com/bellinux/protobject-doc/wiki/Prototipo-Semaforo-Peatonal)
 
 ## Materiales necesarios
 1. Calle de papel
@@ -92,4 +96,6 @@ El bloque **if (touched) do** verifica la condición: _¿el botón està siendo 
 Si es así, **se invierten los semáforos** y **espera 4 segundos** para que el peatón pueda pasar.
 
 El programa se repite hasta que no se interrumpe manualmente.
+
+
 
