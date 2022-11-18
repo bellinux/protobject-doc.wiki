@@ -46,7 +46,7 @@ Los pasos son:
 
 ## Semáforo con parpadeo en ciclo
 ### Contexto
-Se crea un semáforo que muestra la secuencia: rojo, verde, verde parpadeando 8 veces.
+Se crea un semáforo que muestra la secuencia: rojo, verde, verde parpadeando 8 veces. Ver video: https://youtu.be/zRCnc3yjcR8
 
 ![image](https://user-images.githubusercontent.com/4281991/202770995-aede02d5-2e3c-45bf-8ef7-66dad57b59f6.png)
 
@@ -56,22 +56,17 @@ Se crea un semáforo que muestra la secuencia: rojo, verde, verde parpadeando 8 
 
 El bloque **repeat _x_ times** repite las instrucciones dentro de él tantas veces como se indique.
 
-### Funcionamiento
-https://youtu.be/zRCnc3yjcR8
 
 ### Un ciclo especial
 ¿Y si queremos que todo el ciclo del semáforo se repita hasta el infinito?
 
-Creamos un semáforo donde se repite, hasta el infinito, la secuencia: rojo, verde, verde parpadeando 8 veces.
+Creamos un semáforo donde se repite, hasta el infinito, la secuencia: rojo, verde, verde parpadeando 8 veces. Ver video: https://youtu.be/gsCF0cTziXU
 
 ![image](https://user-images.githubusercontent.com/4281991/202772028-e92aedc9-d5e7-4f36-840f-22d7901e710d.png)
 
 El **main loop** repite las instrucciones dentro de él de forma infinita.
 
 ![image](https://user-images.githubusercontent.com/4281991/202772327-929d79bc-e860-4ebe-aa1d-1a63a4686c05.png)
-
-### Funcionamiento
-https://youtu.be/gsCF0cTziXU
 
 ## Semáforo peatonal
 ### Contexto
@@ -81,7 +76,12 @@ Hay una calle por la que pasan muchos autos y poca gente. Así que se decide cre
 
 ### Funcionamiento
 
-Se usan dos smartphone, uno como semáforo peatonal con botón y otro como semáforo para los autos: https://youtu.be/EYFBdTiFTyM
+Se usan dos smartphone, uno como **semáforo peatonal** con **botón touch** y otro como semáforo para los autos: 
+
+![lampara-col](https://user-images.githubusercontent.com/4281991/202726651-665cec7d-64dd-4ce0-84ec-c9b8f0b20975.png)
+![touch](https://user-images.githubusercontent.com/4281991/202727655-c025bc86-7378-4fba-abda-b60af06f9407.png)
+
+Video: https://youtu.be/EYFBdTiFTyM
 [![image](https://user-images.githubusercontent.com/4281991/202775284-e6f423a5-8077-4467-a35e-8ba3c5976f0e.png)](https://youtu.be/EYFBdTiFTyM)
 
 
