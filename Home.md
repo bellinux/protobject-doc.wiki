@@ -29,3 +29,5 @@ Protobject permite transformar los smartphones en varios dispositivos diferentes
 
 
 Combinando y programando estos dispositivo a través de [Blockly](https://developers.google.com/blockly), un lenguaje de programación visual, es posible crear varios prototipos.
+
+[Lista de prototipos](https://github.com/bellinux/protobject-doc/wiki/Prototipos) - ver ejemplos de prototipos que se pueden crear con Protobject
