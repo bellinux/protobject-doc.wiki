@@ -1,1 +1,1 @@
-[Protobject Cloud](http://app.protobject.com) [Señala un bug](http://app.protobject.com/bugform/)
+[Protobject Cloud](http://app.protobject.com) | [Señala un bug](http://app.protobject.com/bugform/)
