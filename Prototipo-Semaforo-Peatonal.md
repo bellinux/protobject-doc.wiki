@@ -1,5 +1,6 @@
 ## Descripción
-Semáforo con botón peatonal.
+Semáforo con botón peatonal. En principio, es siempre verde para los autos y rojo para los peatones.
+Cuando el peatón presiona un botón se vuelve rojo para los auto y verde para el peatón el tiempo necesario que el peatón cruza la calle.
 
 ## Componentes usados
 ![lampara-col](https://user-images.githubusercontent.com/4281991/202726651-665cec7d-64dd-4ce0-84ec-c9b8f0b20975.png)
