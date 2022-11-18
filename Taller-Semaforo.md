@@ -7,14 +7,16 @@ Creamos varios tipos de semáforos.
 3. Dos smartphones
 
 ## Conceptos ensenados
-* Algoritmo, ciclos
+* Algoritmo
+* Ciclos
 
-## Fase 1
+## Semáforo simple
 ### Contexto
 Se crea un semáforo que muestra la secuencia de colores: rojo - (espera) - verde.
 
 ![image](https://user-images.githubusercontent.com/4281991/202767853-d82381cd-b64d-432f-a726-fd25cc3d54e3.png)
 
+### Funcionamento
 https://youtu.be/ia04uMihL54
 
 ### Algoritmo
