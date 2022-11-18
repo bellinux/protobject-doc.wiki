@@ -1,7 +1,7 @@
 ## Descripción
-Semáforo verde que cambia a rojo
+Semáforo verde que cambia a rojo.
 
-## Componentes
+## Componentes usados
 ![lampara-col](https://user-images.githubusercontent.com/4281991/202726651-665cec7d-64dd-4ce0-84ec-c9b8f0b20975.png)
 
 ## Bloques
