@@ -9,3 +9,4 @@ Tienes una idea de prototipo? Agrégala al final de esta tabla.
 | 003| [Semáforo peatonal](Prototipo-Semaforo-Peatonal) | Semáforo peatonal  | [bellinux](https://github.com/bellinux) |
 | 004| [Faro](Prototipo-Faro) | Faro que parpadea gradualmente | [bellinux](https://github.com/bellinux) |
 | 005| [Faro con interruptor](Prototipo-Faro-Interruptor) | Faro que parpadea con interruptor | [bellinux](https://github.com/bellinux) |
+| 006| [Caja de seguridad](Prototipo-Caja-Seguridad) | Caja de seguridad con alarma se se puede desactivar| [bellinux](https://github.com/bellinux) |
