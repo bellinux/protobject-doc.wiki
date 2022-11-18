@@ -6,7 +6,7 @@ Semáforo con botón peatonal.
 ![touch](https://user-images.githubusercontent.com/4281991/202727655-c025bc86-7378-4fba-abda-b60af06f9407.png)
 
 ## Bloques
-<img src="https://user-images.githubusercontent.com/4281991/202749904-0b50426f-7632-41de-8583-c7a8b2ca53e3.png"  width="250">
+<img src="https://user-images.githubusercontent.com/4281991/202749904-0b50426f-7632-41de-8583-c7a8b2ca53e3.png"  width="350">
 
 ## Video
 https://youtu.be/EYFBdTiFTyM
