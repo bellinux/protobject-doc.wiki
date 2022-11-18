@@ -19,8 +19,7 @@ Se crea un semáforo que muestra la secuencia de colores: rojo - (espera) - verd
 ![image](https://user-images.githubusercontent.com/4281991/202767853-d82381cd-b64d-432f-a726-fd25cc3d54e3.png)
 
 ### Funcionamiento
-En este caso vamos a usar el smartphone como lampara colorada.
-https://youtu.be/ia04uMihL54
+En este caso vamos a usar el smartphone como lampara colorada: https://youtu.be/ia04uMihL54
 [![image](https://user-images.githubusercontent.com/4281991/202774038-d8ded6d4-186d-4556-b8a5-7741023e5acc.png)](https://youtu.be/ia04uMihL54)
 
 
@@ -76,14 +75,21 @@ Hay una calle por la que pasan muchos autos y poca gente. Así que se decide cre
 * es siempre verde para los auto y rojo para las personas;
 * si una persona quiere pasar, puede pulsar un botón para reservar el semáforo y así invertir el semáforo por algunos segundos y poder pasar.
 
+### Funcionamiento
+
+Se usan dos smartphone, uno como semáforo peatonal con botón y otro como semáforo para los autos: https://youtu.be/EYFBdTiFTyM
+![image](https://user-images.githubusercontent.com/4281991/202775284-e6f423a5-8077-4467-a35e-8ba3c5976f0e.png)
+
+
 ### Condicional IF simple
 
 ![image](https://user-images.githubusercontent.com/4281991/202773210-8671de31-ed1c-4b61-ae66-c7d937fc2d37.png)
 
 El programa **se repite al infinito** poniendo el color del semáforo del auto en verde y el del peatón en rojo.
+
 El bloque **if (touched) do** verifica la condición: _¿el botón està siendo presionado?_
+
 Si es así, **se invierten los semáforos** y **espera 4 segundos** para que el peatón pueda pasar.
+
 El programa se repite hasta que no se interrumpe manualmente.
 
-### Funcionamiento
-https://youtu.be/EYFBdTiFTyM
