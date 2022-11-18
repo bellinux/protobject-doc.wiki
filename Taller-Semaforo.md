@@ -1,5 +1,4 @@
 ## Escenario
-Creamos varios tipos de semáforos.
 En este taller, basado en los prototipos [Semáforo simple](https://github.com/bellinux/protobject-doc/wiki/Prototipo-Semaforo-Simple), [Semáforo con parpadeo](https://github.com/bellinux/protobject-doc/wiki/Prototipo-Semaforo-Parpadeo), y [Semáforo peatonal](https://github.com/bellinux/protobject-doc/wiki/Prototipo-Semaforo-Peatonal) vamos a crear varios tipos de semáforos.
 
 ## Materiales necesarios
