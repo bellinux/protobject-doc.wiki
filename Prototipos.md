@@ -1,6 +1,6 @@
 Esta es una lista de prototipos que es posible crear con Protobject.
 
-Tienes una idea de prototipo? Agrégala a esta lista.
+Tienes una idea de prototipo? Agrégala al final de esta lista.
 
 | id| Nombre| Descripcion| Autor| Link|
 | ---| --- | --- |--- |--- |
