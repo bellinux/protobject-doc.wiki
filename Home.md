@@ -4,6 +4,7 @@ El objetivo de la plataforma es fomentar el aprendizaje de la programación a tr
 
 Protobject permite transformar los smartphones en varios dispositivos diferentes que pueden ser programados a conveniencia.
 
-![alldev-rep](https://user-images.githubusercontent.com/4281991/202724177-fec83e09-5460-48c9-9423-15ac508ee6fe.png)
+![lampara](https://user-images.githubusercontent.com/4281991/202726180-cbb710b9-7d3a-4af5-9dff-983b6032991e.png)
+
 
 Combinando y programando estos dispositivo a través de [Blockly](https://developers.google.com/blockly), un lenguaje de programación visual, es posible crear varios prototipos.
