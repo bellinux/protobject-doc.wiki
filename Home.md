@@ -4,9 +4,6 @@ El objetivo de la plataforma es **fomentar el aprendizaje de la programación** 
 
 Protobject permite transformar los smartphones en varios dispositivos diferentes que pueden ser **programados a conveniencia**.
 
-
-
-
 ![lampara](https://user-images.githubusercontent.com/4281991/202726648-9adeaab8-5190-4b6e-a4bf-fae76b0836ab.png)
 ![lampara-col](https://user-images.githubusercontent.com/4281991/202726651-665cec7d-64dd-4ce0-84ec-c9b8f0b20975.png)
 ![boton-onoff](https://user-images.githubusercontent.com/4281991/202727651-f2647e50-a9d4-427f-95a1-e462bda116e9.png)
@@ -26,8 +23,16 @@ Protobject permite transformar los smartphones en varios dispositivos diferentes
 ![luzsensor](https://user-images.githubusercontent.com/4281991/202727697-8aa548af-c0a1-4d64-8f07-49d5ccaf7f47.png)
 ![camerarecognizer](https://user-images.githubusercontent.com/4281991/202727699-77fc8411-504f-484a-89e1-9c87461390ff.png)
 
+Combinando y programando estos dispositivo a través de [Blockly](https://developers.google.com/blockly), un lenguaje de programación visual, es posible [crear varios prototipos](https://github.com/bellinux/protobject-doc/wiki/Prototipos). 
+
+![buttonproto](https://user-images.githubusercontent.com/4281991/202736598-12e92c97-5ee5-4c5b-ac79-02cccf65226a.png)
 
 
-Combinando y programando estos dispositivo a través de [Blockly](https://developers.google.com/blockly), un lenguaje de programación visual, es posible crear varios prototipos.
+Los [prototipos](https://github.com/bellinux/protobject-doc/wiki/Prototipos) constituyen la base de partida para desarrollar talleres:
+* Un taller es una **actividad estructurada**, de una duración de ~1.5 horas, que esta diseñada para favorecer el aprendizaje de uno o mas conceptos de programación.
+* Un taller es una actividad donde los estudiantes **crean uno o mas prototipos** a través de un enfoque pedagógico que tiene como objetivo enseñar uno o mas conceptos de programación.
+* Un taller define un escenario claro que soluciona un problema de vida real concreto a través el uso de la programación.
 
-[Lista de prototipos](https://github.com/bellinux/protobject-doc/wiki/Prototipos) - ver ejemplos de prototipos que se pueden crear con Protobject
+![buttontaller](https://user-images.githubusercontent.com/4281991/202736613-e0c4a412-4944-422d-ab6c-39b762d84dbc.png)
+
+
