@@ -19,7 +19,10 @@ Se crea un semáforo que muestra la secuencia de colores: rojo - (espera) - verd
 ![image](https://user-images.githubusercontent.com/4281991/202767853-d82381cd-b64d-432f-a726-fd25cc3d54e3.png)
 
 ### Funcionamiento
-En este caso vamos a usar el smartphone como lampara colorada: https://youtu.be/ia04uMihL54
+En este caso vamos a usar el smartphone como **lampara colorada**: 
+![lampara-col](https://user-images.githubusercontent.com/4281991/202726651-665cec7d-64dd-4ce0-84ec-c9b8f0b20975.png)
+
+Video: https://youtu.be/ia04uMihL54
 [![image](https://user-images.githubusercontent.com/4281991/202774038-d8ded6d4-186d-4556-b8a5-7741023e5acc.png)](https://youtu.be/ia04uMihL54)
 
 
