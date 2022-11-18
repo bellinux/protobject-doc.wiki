@@ -19,6 +19,8 @@ Se crea un semáforo que muestra la secuencia de colores: rojo - (espera) - verd
 ![image](https://user-images.githubusercontent.com/4281991/202767853-d82381cd-b64d-432f-a726-fd25cc3d54e3.png)
 
 ### Funcionamiento
+![image](https://user-images.githubusercontent.com/4281991/202773944-c099daf3-025c-494b-b9ac-d0f82870d0a3.png)
+
 https://youtu.be/ia04uMihL54
 
 ### Algoritmo
