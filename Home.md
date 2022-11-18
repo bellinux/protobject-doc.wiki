@@ -25,7 +25,7 @@ Protobject permite transformar los smartphones en varios dispositivos diferentes
 
 Combinando y programando estos dispositivo a través de [Blockly](https://developers.google.com/blockly), un lenguaje de programación visual, es posible [crear varios prototipos](https://github.com/bellinux/protobject-doc/wiki/Prototipos). 
 
-![buttonproto](https://user-images.githubusercontent.com/4281991/202736598-12e92c97-5ee5-4c5b-ac79-02cccf65226a.png)
+[![buttonproto](https://user-images.githubusercontent.com/4281991/202736598-12e92c97-5ee5-4c5b-ac79-02cccf65226a.png)](https://github.com/bellinux/protobject-doc/wiki/Prototipos)
 
 
 Los [prototipos](https://github.com/bellinux/protobject-doc/wiki/Prototipos) constituyen la base de partida para desarrollar talleres:
@@ -33,6 +33,6 @@ Los [prototipos](https://github.com/bellinux/protobject-doc/wiki/Prototipos) con
 * Un taller es una actividad donde los estudiantes **crean uno o mas prototipos** a través de un enfoque pedagógico que tiene como objetivo enseñar uno o mas conceptos de programación.
 * Un taller define un **escenario claro** que soluciona un **problema de vida real concreto** a través el uso de la programación.
 
-![buttontaller](https://user-images.githubusercontent.com/4281991/202736613-e0c4a412-4944-422d-ab6c-39b762d84dbc.png)
+[![buttontaller](https://user-images.githubusercontent.com/4281991/202736613-e0c4a412-4944-422d-ab6c-39b762d84dbc.png)](https://github.com/bellinux/protobject-doc/wiki/Prototipos)
 
 
