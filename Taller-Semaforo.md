@@ -9,6 +9,7 @@ Creamos varios tipos de semáforos.
 ## Conceptos ensenados
 * Algoritmo
 * Ciclos
+* Condicional IF simple
 
 ## Semáforo simple
 ### Contexto
@@ -16,7 +17,7 @@ Se crea un semáforo que muestra la secuencia de colores: rojo - (espera) - verd
 
 ![image](https://user-images.githubusercontent.com/4281991/202767853-d82381cd-b64d-432f-a726-fd25cc3d54e3.png)
 
-### Funcionamento
+### Funcionamiento
 https://youtu.be/ia04uMihL54
 
 ### Algoritmo
@@ -35,4 +36,49 @@ Los pasos son:
 ¿No hay más instrucciones? El programa **termina**.
 
 
+## Semáforo con parpadeo en ciclo
+### Contexto
+Se crea un semáforo que muestra la secuencia: rojo, verde, verde parpadeando 8 veces.
 
+![image](https://user-images.githubusercontent.com/4281991/202770995-aede02d5-2e3c-45bf-8ef7-66dad57b59f6.png)
+
+### Ciclo simple
+
+![image](https://user-images.githubusercontent.com/4281991/202771420-928d5d46-3d8a-428b-ad17-215836d45f01.png)
+
+El bloque **repeat _x_ times** repite las instrucciones dentro de él tantas veces como se indique.
+
+### Funcionamiento
+https://youtu.be/zRCnc3yjcR8
+
+### Un ciclo especial
+¿Y si queremos que todo el ciclo del semáforo se repita hasta el infinito?
+
+Creamos un semáforo donde se repite, hasta el infinito, la secuencia: rojo, verde, verde parpadeando 8 veces.
+
+![image](https://user-images.githubusercontent.com/4281991/202772028-e92aedc9-d5e7-4f36-840f-22d7901e710d.png)
+
+El **main loop** repite las instrucciones dentro de él de forma infinita.
+
+![image](https://user-images.githubusercontent.com/4281991/202772327-929d79bc-e860-4ebe-aa1d-1a63a4686c05.png)
+
+### Funcionamiento
+https://youtu.be/gsCF0cTziXU
+
+## Semáforo peatonal
+### Contexto
+Hay una calle por la que pasan muchos autos y poca gente. Así que se decide crear un semáforo que:
+* es siempre verde para los auto y rojo para las personas;
+* si una persona quiere pasar, puede pulsar un botón para reservar el semáforo y así invertir el semáforo por algunos segundos y poder pasar.
+
+### Condicional IF simple
+
+![image](https://user-images.githubusercontent.com/4281991/202773210-8671de31-ed1c-4b61-ae66-c7d937fc2d37.png)
+
+El programa **se repite al infinito** poniendo el color del semáforo del auto en verde y el del peatón en rojo.
+El bloque **if (touched) do** verifica la condición: _¿el botón està siendo presionado?_
+Si es así, **se invierten los semáforos** y **espera 4 segundos** para que el peatón pueda pasar.
+El programa se repite hasta que no se interrumpe manualmente.
+
+### Funcionamiento
+https://youtu.be/EYFBdTiFTyM
