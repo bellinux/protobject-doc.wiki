@@ -8,5 +8,7 @@ Dispositivo que sugiere la correcta cantidad de movimiento para hacer deporte sa
 ## Bloques
 ![image](https://user-images.githubusercontent.com/4281991/202786757-1a9aa11b-07ce-42e4-b306-369dbacb68b1.png)
 
+Imagen grande: https://user-images.githubusercontent.com/4281991/202786757-1a9aa11b-07ce-42e4-b306-369dbacb68b1.png
+
 ## Video
 https://youtu.be/YphG_bG0n1s
