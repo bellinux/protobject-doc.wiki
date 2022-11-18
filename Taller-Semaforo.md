@@ -78,7 +78,7 @@ Hay una calle por la que pasan muchos autos y poca gente. Así que se decide cre
 ### Funcionamiento
 
 Se usan dos smartphone, uno como semáforo peatonal con botón y otro como semáforo para los autos: https://youtu.be/EYFBdTiFTyM
-![image](https://user-images.githubusercontent.com/4281991/202775284-e6f423a5-8077-4467-a35e-8ba3c5976f0e.png)
+[![image](https://user-images.githubusercontent.com/4281991/202775284-e6f423a5-8077-4467-a35e-8ba3c5976f0e.png)](https://youtu.be/EYFBdTiFTyM)
 
 
 ### Condicional IF simple
