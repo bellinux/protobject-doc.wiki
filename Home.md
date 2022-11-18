@@ -23,12 +23,12 @@ Protobject permite transformar los smartphones en varios dispositivos diferentes
 ![luzsensor](https://user-images.githubusercontent.com/4281991/202727697-8aa548af-c0a1-4d64-8f07-49d5ccaf7f47.png)
 ![camerarecognizer](https://user-images.githubusercontent.com/4281991/202727699-77fc8411-504f-484a-89e1-9c87461390ff.png)
 
-Combinando y programando estos dispositivo a través de [Blockly](https://developers.google.com/blockly), un lenguaje de programación visual, es posible [crear varios prototipos](https://github.com/bellinux/protobject-doc/wiki/Prototipos). 
+Combinando y programando estos dispositivo a través de [Blockly](https://developers.google.com/blockly), un lenguaje de programación visual, es posible crear varios prototipos. 
 
 [![buttonproto](https://user-images.githubusercontent.com/4281991/202736598-12e92c97-5ee5-4c5b-ac79-02cccf65226a.png)](https://github.com/bellinux/protobject-doc/wiki/Prototipos)
 
 
-Los [prototipos](https://github.com/bellinux/protobject-doc/wiki/Prototipos) constituyen la base de partida para desarrollar talleres:
+Los prototipos constituyen la base de partida para desarrollar talleres:
 * Un taller es una **actividad estructurada**, de una duración de ~1.5 horas, que esta diseñada para favorecer el aprendizaje de uno o mas conceptos de programación.
 * Un taller es una actividad donde los estudiantes **crean uno o mas prototipos** a través de un enfoque pedagógico que tiene como objetivo enseñar uno o mas conceptos de programación.
 * Un taller define un **escenario claro** que soluciona un **problema de vida real concreto** a través el uso de la programación.
