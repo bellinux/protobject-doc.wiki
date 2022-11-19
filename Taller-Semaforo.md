@@ -49,7 +49,7 @@ Los pasos son:
 ### Contexto
 Se crea un semáforo que muestra la secuencia: rojo, verde, verde parpadeando 8 veces. Ver video: https://youtu.be/zRCnc3yjcR8
 
-![image](https://user-images.githubusercontent.com/4281991/202770995-aede02d5-2e3c-45bf-8ef7-66dad57b59f6.png)
+<img src="https://user-images.githubusercontent.com/4281991/202770995-aede02d5-2e3c-45bf-8ef7-66dad57b59f6.png" width="400"/>
 
 ### Ciclo simple
 
