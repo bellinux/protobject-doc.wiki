@@ -16,7 +16,7 @@ En este taller (basado en los prototipos [semáforo con parpadeo](https://github
 ### Contexto
 Se crea un semáforo que muestra la secuencia de colores: rojo - (espera) - verde.
 
-![image](https://user-images.githubusercontent.com/4281991/202767853-d82381cd-b64d-432f-a726-fd25cc3d54e3.png)
+<img src="https://user-images.githubusercontent.com/4281991/202767853-d82381cd-b64d-432f-a726-fd25cc3d54e3.png" width="400"/>
 
 ### Funcionamiento
 En este caso vamos a usar un smartphone como **lampara colorada** para reproducir el semáforo: 
