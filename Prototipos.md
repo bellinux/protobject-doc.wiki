@@ -2,7 +2,7 @@ Esta es una tabla de prototipos que es posible crear con Protobject.
 
 Tienes una idea de prototipo? Agrégala al final de esta tabla.
 
-| id| Nombre| Descripción| Autor|
+| id| Nombre| Descripción| Colaborador(es)|
 | ---| --- | --- |--- |
 | 001| [Semáforo con parpadeo](Prototipo-Semaforo-Parpadeo) | Semáforo que parpadea  | [bellinux](https://github.com/bellinux) |
 | 002| [Semáforo peatonal](Prototipo-Semaforo-Peatonal) | Semáforo peatonal  | [bellinux](https://github.com/bellinux) |
