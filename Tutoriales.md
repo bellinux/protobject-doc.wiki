@@ -1,3 +1,21 @@
 Los tutoriales son aquí: https://github.com/bellinux/tutorial-protobject
 
-Descripción de tutoriales disponibles.
+Tutoriales básicos con los cuales explorar los componentes de Protobject:
+
+https://app.protobject.com/#vibrador
+https://app.protobject.com/#text2speech
+https://app.protobject.com/#smartphoneorientation
+https://app.protobject.com/#smartphonemotion
+https://app.protobject.com/#smartcamera
+https://app.protobject.com/#AudioPlayer
+https://app.protobject.com/#InteractiveWriteDraw
+https://app.protobject.com/#LightIntensity
+https://app.protobject.com/#RGBLamp
+https://app.protobject.com/#Simple-Button
+https://app.protobject.com/#SpeechRecognition
+https://app.protobject.com/#TouchButton
+https://app.protobject.com/#datarecorder
+https://app.protobject.com/#drumkeyboard
+https://app.protobject.com/#environmentalmotion
+https://app.protobject.com/#noiselevel
+https://app.protobject.com/#lamp
