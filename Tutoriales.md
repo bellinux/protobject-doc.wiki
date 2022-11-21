@@ -1,4 +1,4 @@
-Los tutoriales son en formato JSON en este repositorio: https://github.com/bellinux/tutorial-protobject
+Los tutoriales se encuentran en formato JSON en este repositorio: https://github.com/bellinux/tutorial-protobject
 
 Los tutoriales pueden ser ejecutados simplemente agregando el #nombretutorial (sin .json) al final de https://app.protobject.com/
 
