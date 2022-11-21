@@ -1,6 +1,6 @@
 Este Wiki tiene el propósito de mejorar Protobject, una plataforma  de **creación rápida de prototipos interactivos**. 
 
-El objetivo de la plataforma es **fomentar el aprendizaje de la programación** a través la creación de prototipos que solucionan **problemas reales** que puedan realizarse rápidamente solo usando smartphones. [Ver tutoriales.](Tutoriales)
+El objetivo de la plataforma es **fomentar el aprendizaje de la programación** a través la creación de prototipos que solucionan **problemas reales** que puedan realizarse rápidamente solo usando smartphones.
 
 Protobject permite transformar los smartphones en varios dispositivos diferentes que pueden ser **programados a conveniencia**.
 
@@ -23,7 +23,7 @@ Protobject permite transformar los smartphones en varios dispositivos diferentes
 ![luzsensor](https://user-images.githubusercontent.com/4281991/202727697-8aa548af-c0a1-4d64-8f07-49d5ccaf7f47.png)
 ![camerarecognizer](https://user-images.githubusercontent.com/4281991/202727699-77fc8411-504f-484a-89e1-9c87461390ff.png)
 
-Combinando y programando estos dispositivo a través de [Blockly](https://developers.google.com/blockly), un lenguaje de programación visual, es posible crear varios prototipos. 
+Combinando y programando estos dispositivo a través de [Blockly](https://developers.google.com/blockly), un lenguaje de programación visual, es posible crear varios prototipos ([ver tutoriales](Tutoriales)). 
 
 [![buttonproto](https://user-images.githubusercontent.com/4281991/202736598-12e92c97-5ee5-4c5b-ac79-02cccf65226a.png)](https://github.com/bellinux/protobject-doc/wiki/Prototipos)
 
