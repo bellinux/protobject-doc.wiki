@@ -3,5 +3,5 @@ tenga los comandos de voz play y stop. La idea es que la persona utilice el audi
 youtube, de su preferencia, y que pueda tanto pausar como reproducir el audio a través de los
 comandos de voz play y stop respectivamente.
 
-Prototipo en forma de Tutorial: 
+Ver como Tutorial: 
 https://app.protobject.com/#audio-player-with-voice-commands
