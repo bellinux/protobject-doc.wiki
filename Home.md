@@ -1,6 +1,6 @@
 Este Wiki tiene el propósito de mejorar Protobject, una plataforma  de **creación rápida de prototipos interactivos**. 
 
-El objetivo de la plataforma es **fomentar el aprendizaje de la programación** a través la creación de prototipos que solucionan **problemas reales** que puedan realizarse rápidamente solo usando smartphones.
+El objetivo de la plataforma es **fomentar el aprendizaje de la programación** a través la creación de prototipos que solucionan **problemas reales** que puedan realizarse rápidamente solo usando smartphones. [Ver tutoriales.](Tutoriales)
 
 Protobject permite transformar los smartphones en varios dispositivos diferentes que pueden ser **programados a conveniencia**.
 
