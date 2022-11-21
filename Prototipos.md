@@ -17,6 +17,5 @@ Tienes una idea de prototipo? Agrégala al final de esta tabla.
 | 011| [Monitorear luz planta](Prototipo-Monitor-Luz-Planta) | Monitorear la luz que llega a una planta para establecer limites | [TommyRM](https://github.com/TommyRM) |
 | 012| [Reconocedor de objetos](Prototipo-Reconocer-Objeto) | Reconocer objetos reproduciendo su nombre | [TommyRM](https://github.com/TommyRM) |
 | 013| [Alarma de movimiento](Prototipo-Alarma-Movimiento) | Cuando se detecta un movimiento suena una alarma | [TommyRM](https://github.com/TommyRM) |
-
 | 014| [Vibrador con comando touch](Prototipo-Vibrador-Touch) | Cuando se mantiene presionado el botón se activa el vibrador | [TommyRM](https://github.com/TommyRM) |
 | 015| [Sonidos al movimiento](Prototipo-Sonido-Movimiento) | Reproduce sonidos dependiendo de la orientacion del telefono | [TommyRM](https://github.com/TommyRM) |
