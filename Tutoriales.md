@@ -2,7 +2,6 @@ Los tutoriales son aquí: https://github.com/bellinux/tutorial-protobject
 
 Tutoriales básicos con los cuales explorar los componentes de Protobject:
 
-* https://app.protobject.com/#vibrador
 * https://app.protobject.com/#text2speech
 * https://app.protobject.com/#smartphoneorientation
 * https://app.protobject.com/#smartphonemotion
@@ -11,6 +10,7 @@ Tutoriales básicos con los cuales explorar los componentes de Protobject:
 * https://app.protobject.com/#InteractiveWriteDraw
 * https://app.protobject.com/#LightIntensity
 * https://app.protobject.com/#RGBLamp
+* https://app.protobject.com/#vibrator
 * https://app.protobject.com/#Simple-Button
 * https://app.protobject.com/#SpeechRecognition
 * https://app.protobject.com/#TouchButton
