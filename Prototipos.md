@@ -13,3 +13,6 @@ Tienes una idea de prototipo? Agrégala al final de esta tabla.
 | 007| [Visualizador de ruido](Prototipo-Ruido) | Visualiza histórico del ruido ambiental| [bellinux](https://github.com/bellinux) |
 | 008| [Inclinación botella](Prototipo-Inclinacion-Botella) | Retroalimentación auditiva para ciegos que quieren servirse agua de una botella | [bellinux](https://github.com/bellinux) |
 | 009| [Reproductor audio con comandos vocales](Prototipo-AudioVoice) | Pausar y reproducir audio con comandos vocales | [TommyRM](https://github.com/TommyRM) |
+| 010| [Lampara con interruptor](Prototipo-Lampara-Interruptor) | Prender y apagar lampara | [TommyRM](https://github.com/TommyRM) |
+| 011| [Monitorear luz planta](Prototipo-Monitor-Luz-Planta) | Monitorear la luz que llega a una planta para establecer limites | [TommyRM](https://github.com/TommyRM) |
+| 012| [Reconocedor de objetos](Prototipo-AudioVoice) | Reconocer objetos reproduciendo su nombre | [TommyRM](https://github.com/TommyRM) |
