@@ -12,4 +12,4 @@ Tienes una idea de prototipo? Agrégala al final de esta tabla.
 | 006| [Dispositivo deporte](Prototipo-Deporte) | Dispositivo que indica si el usuario esta haciendo actividad física correctamente| [bellinux](https://github.com/bellinux) |
 | 007| [Visualizador de ruido](Prototipo-Ruido) | Visualiza histórico del ruido ambiental| [bellinux](https://github.com/bellinux) |
 | 008| [Inclinación botella](Prototipo-Inclinacion-Botella) | Retroalimentación auditiva para ciegos que quieren servirse agua de una botella | [bellinux](https://github.com/bellinux) |
-| 009| [Reproductor audio con comandos vocales](Prototipo-AudioVoice) | Pausar y reproducir audio con comandos vocales | [bellinux](https://github.com/bellinux) |
+| 009| [Reproductor audio con comandos vocales](Prototipo-AudioVoice) | Pausar y reproducir audio con comandos vocales | [TommyRM](https://github.com/TommyRM) |
